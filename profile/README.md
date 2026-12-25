@@ -26,4 +26,4 @@ Please drop us a line at **[contact@bosq.dev](mailto:contact@bosq.dev)** or rais
 
 ---
 
-**bosq.dev** — Innovation isn’t always about building the best — it’s about using the best differently.
+**bosq** — Everyone talks about AI. We make it work.
