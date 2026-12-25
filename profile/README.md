@@ -1,4 +1,4 @@
-# bosq.dev
+# bosq
 
 bosq.dev is a software engineering studio dedicated to helping companies apply AI where it drives real advantage - from strategy sprints to production deployments.
 
