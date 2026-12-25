@@ -1,10 +1,10 @@
 # bosq
 
-bosq.dev is a software engineering studio dedicated to helping companies apply AI where it drives real advantage - from strategy sprints to production deployments.
+bosq is a software engineering studio dedicated to helping companies apply AI where it drives real advantage - from strategy sprints to production deployments.
 
 ## 👋 About Us
 
-Welcome to the official GitHub organization for bosq.dev!
+Welcome to the official GitHub organization for bosq!
 
 We are a team of expert engineers and AI specialists passionate about building scalable, production-ready intelligent systems. We partner with companies to turn complex business challenges into practical, data-driven solutions.
 
